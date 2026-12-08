@@ -28,7 +28,7 @@ $ prosperity-fidelity "Official Result 270996.zip"
 pip install git+https://github.com/daniph04/prosperity-fidelity
 ```
 
-Python 3.9+. It installs `prosperity4btest` as the backtesting engine.
+Python 3.10+. It installs `prosperity4btest` as the backtesting engine.
 
 ## Use
 
