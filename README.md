@@ -64,7 +64,7 @@ Options:
 
 ## What I found replaying my own submissions
 
-I replayed my four official submissions from IMC Prosperity 4 rounds 1-4 (team Tomato Cartel).
+I replayed my four official submissions from IMC Prosperity 4 rounds 1-4 (entered solo as Tomato Cartel).
 PnL is fills marked at the final mid; prosperity4btest 5.0.0.
 
 **Default settings reproduce the official runs closely**
