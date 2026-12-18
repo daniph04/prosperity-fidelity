@@ -1,6 +1,10 @@
-# prosperity-fidelity
+<a href="#install"><img src="assets/banner.svg" width="100%" alt="prosperity-fidelity: how much can you trust your IMC Prosperity 4 backtest?"></a>
 
-How much can you trust your IMC Prosperity 4 backtest?
+<p align="center">
+  <a href="#install"><img src="assets/btn-install.svg" height="36" alt="Install"></a>
+  <a href="#what-i-found-replaying-my-own-submissions"><img src="assets/btn-findings.svg" height="36" alt="What I found"></a>
+  <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
+</p>
 
 `prosperity-fidelity` takes an official result from the Prosperity platform, replays the same
 algorithm on exactly the same market data with the community backtester
