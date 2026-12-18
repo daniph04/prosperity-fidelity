@@ -26,6 +26,8 @@ $ prosperity-fidelity "Official Result 270996.zip"
 - First divergence at timestamp 65,700 on ASH_COATED_OSMIUM: official position -40, backtester -36.
 ```
 
+I built this after [my solo IMC Prosperity 4 entry](https://github.com/daniph04/imc-prosperity-4-case-study). The case study explains the competition; this repository contains the reusable comparison tool. The upstream backtester remains a separate community project.
+
 ## Install
 
 ```bash

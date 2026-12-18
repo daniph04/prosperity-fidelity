@@ -9,3 +9,11 @@ dist/
 # official results stay on your machine
 *.zip
 *.log
+
+# Local configuration and macOS metadata
+.env
+.env.*
+!.env.example
+!.env.*.example
+.DS_Store
+._*
