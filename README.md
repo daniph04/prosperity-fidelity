@@ -1,10 +1,24 @@
-<a href="#install"><img src="assets/banner.svg" width="100%" alt="prosperity-fidelity: how much can you trust your IMC Prosperity 4 backtest?"></a>
+<a href="#install"><img src="assets/banner.svg" width="100%" alt="prosperity-fidelity: why didn't my trading results match the official ones?"></a>
 
 <p align="center">
   <a href="#install"><img src="assets/btn-install.svg" height="36" alt="Install"></a>
   <a href="#what-i-found-replaying-my-own-submissions"><img src="assets/btn-findings.svg" height="36" alt="What I found"></a>
   <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
 </p>
+
+**My trading results on my computer didn't always match the official ones. I made this small tool to find out why.**
+
+**The problem.** In IMC Prosperity, a trading competition, you test your program at home before you send it. Sometimes the home test says one thing and the official result says another.
+
+**What I did.** I built a tool with AI coding tools that puts both results side by side and shows the first moment where they stop matching.
+
+**What came out.** I tried it on my four official results. In three of them, the home test was within half a percent of the official profit. In the other one it was 2.1% off. I also sent three fixes to the home tester, which is someone else's project.
+
+**What I learned.** A small mistake in how you load the data can change everything. If you count your own trades twice, the profit looks up to 3.8 times bigger than it really was.
+
+*The rest of this page is for people who want to use it.*
+
+## What it does
 
 `prosperity-fidelity` takes an official result from the Prosperity platform, replays the same
 algorithm on exactly the same market data with the community backtester
