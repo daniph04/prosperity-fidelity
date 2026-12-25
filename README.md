@@ -6,15 +6,11 @@
   <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
 </p>
 
-**My trading results on my computer didn't always match the official ones. I made this small tool to find out why.**
+My trading program said one thing on my computer and sometimes another in the competition. I wanted to know why, so I made a tool that compares the two and shows the first moment they stop matching.
 
-**The problem.** In IMC Prosperity, a trading competition, you test your program at home before you send it. Sometimes the home test says one thing and the official result says another.
+I tried it on my four official results. Three were within half a percent, and the other one was 2.1% off. I also found that if you count your own trades twice when you load the data, the profit looks up to 3.8 times bigger than it was. I sent three fixes to the home tester, which is someone else's project.
 
-**What I did.** I built a tool with AI coding tools that puts both results side by side and shows the first moment where they stop matching.
-
-**What came out.** I tried it on my four official results. In three of them, the home test was within half a percent of the official profit. In the other one it was 2.1% off. I also sent three fixes to the home tester, which is someone else's project.
-
-**What I learned.** A small mistake in how you load the data can change everything. If you count your own trades twice, the profit looks up to 3.8 times bigger than it really was.
+I built it with AI coding tools.
 
 *The rest of this page is for people who want to use it.*
 
